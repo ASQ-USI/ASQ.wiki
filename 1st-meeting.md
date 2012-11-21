@@ -7,10 +7,10 @@ Topics:
 
 Git Commands:
 -------------
-- git checkout -b <branchname> // creates a new local branch and switces to it
-- git push -u origin my_branch // push your branch to the remote server and tracks
-- git commit -m "" // Meaningfull commit messages. Always on the present tense. First line up to 62 chars. Second line empty. The rest of the description third line and after.
-git blame 
+    $ git checkout -b <branchname> // creates a new local branch and switces to it
+    $ git push -u origin my_branch // push your branch to the remote server and tracks
+    $ git commit -m "" // Meaningfull commit messages. Always on the present tense. First line up to 62 chars. Second line empty. The rest of the description third line and after.
+    $ git blame 
 
 Git workflow:
 -------------
