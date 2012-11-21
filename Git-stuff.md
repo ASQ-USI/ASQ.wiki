@@ -10,7 +10,8 @@
     # commit the changes
     $ git commit -m "Meaningful commit message"
 
-    # the following command also creates a remote branch 'origin/my_branch' for 'my_branch' and lets git know that you want 'my_branch' to start tracking 'origin/my_branch':
+    # the following command also creates a remote branch 'origin/my_branch' for 'my_branch' 
+    # and lets git know that you want 'my_branch' to start tracking 'origin/my_branch':
     $ git push -u origin my_branch
 
     # I can now pull or push, without having to specify the current branch
