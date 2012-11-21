@@ -79,14 +79,14 @@
     #The above is syntactic sugar for
     $ git push origin :<branchName>
 
-    # and yes the ':' is a rather obtuse syntax for deleting a branch
+    # and yes the ':' is a rather obtuse syntax for deleting a branch!
 
 # Tutorials
 1. [Git Magic](http://www-cs-students.stanford.edu/~blynn/gitmagic/)
 2. [Pro Git](http://git-scm.com/book)
 3. [Screencasts](http://gitcasts.com/)
 4. Stack overflow tutorial (answers to common questions in a structured way): http://stackoverflow.com/questions/315911/git-for-beginners-the-definitive-practical-guide
-5. [Heroku Cheat Sheet for git](https://na1.salesforce.com/help/doc/en/salesforce_git_developer_cheatsheet.pdf)
+5. [Heroku Cheat Sheet for Git](https://na1.salesforce.com/help/doc/en/salesforce_git_developer_cheatsheet.pdf)
 6. [Visual Git Cheat Sheet](http://ndpsoftware.com/git-cheatsheet.html) 
 
 # Rebase
