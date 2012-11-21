@@ -3,7 +3,7 @@ KickOff meeting for ASQ
 
 Topics:
 -------
--Development workflow
+**Development workflow**
 
 Git Commands:
 -------------
