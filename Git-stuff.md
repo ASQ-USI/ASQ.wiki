@@ -1,8 +1,14 @@
 #Short guide
 ## When I want to create a new branch:
-
+    #create a new branch named "mine" from the current branch
     $ git checkout -b mine
-    # commit some stuff
+
+    # do some stuff and commit changes
+    # after you have make changes to some files you can add them all (-A option) for your next commit
+    $ git add -A
+    
+    # commit the changes
+    $ git commit -m "Meaningful commit message"
 
     # the following command also creates a remote branch 'origin/my_branch' for 'my_branch' and lets git know that you want 'my_branch' to start tracking 'origin/my_branch':
     $ git push -u origin my_branch
