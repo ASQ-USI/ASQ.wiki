@@ -21,4 +21,23 @@ This case only uses two collections, the users and the slides:
 This can also be found on the [suggestion page](https://github.com/jacquesd/ASQ/wiki/Suggestions).
 
 #### Pros And Cons
-Soon...
+<table>
+<tr><th>First Suggestion</th><th>Second Suggestion</th></tr>
+<tr><td>
+<table>
+<tr><th>Pros</th><th>Cons</th></tr>
+<tr><td>Modular</td><td>More complex</td></th>
+<tr><td>Scale more easily</td><td>Larger number of collections</td></th>
+<tr><td>Separation of information</td><td> Redundancy and increased overhead</td></th>
+<tr><td>Organised, easy to maintain</td><td></td></th>
+</table>
+</td><td>
+<table>
+<tr><th>Pros</th><th>Cons</th></tr>
+<tr><td>Simple</td><td>Rigidity</td></th>
+<tr><td>Less collections</td><td>Immobility</td></th>
+<tr><td>No needless repetition</td><td>More difficult to share nformation</td></th>
+<tr><td>Faster to implement at first</td><td></td></th>
+</table>
+</td></tr>
+</table>
