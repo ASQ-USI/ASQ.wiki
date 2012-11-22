@@ -36,4 +36,4 @@ Sldes are uploaded as above. (As an archive if the upload of a directory is not 
 the questions.json file is parsed and integrated in a collection, the rest of the uploaded data remains as is, in the folder.
 
 The remaining data will be stored in a multiples collections (MangoDB). See chart below:
-![Data Structure](http://atelier.inf.usi.ch/~dafflonj/asq/ASQ_DB_model.png)i
+![Data Structure](http://atelier.inf.usi.ch/~dafflonj/asq/ASQ_DB_model.png)
