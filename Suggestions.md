@@ -21,5 +21,5 @@ The folder has the following structure:
  * **Folder (Presentation title)**
      * **index.html** Only contains the div="impress" part of the impress presentation not a full html page. Eventually could be changed to index.ejs or impress.ejs.
      * **style.css** (style used for your impress presentation)
-     * **extra files** such as images (cna be in an img folder)
+     * **extra files** such as images (can be in an img folder)
      * no js files allowed (?)
