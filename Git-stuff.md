@@ -1,5 +1,6 @@
 #Short guide
 ## When I want to create a new branch:
+```bash
     #create a new branch named "mine" from the current branch
     $ git checkout -b mine
 
@@ -18,9 +19,9 @@
     # as an argument; I just mess around with the checked-out branch:
     $ git push
     $ git pull --rebase
-
+```
 ## When I want to work on sb else's branch:
-
+```bash
     # fetch 'not_mine' from 'origin' and let git know I want a new branch
     # called 'not_mine' to track 'origin/not_mine'
     $ git fetch origin not_mine:not_mine
@@ -30,8 +31,9 @@
     $ git checkout not_mine
     $ git push
     $ git pull --rebase
-
+```
 ## Typical workflow
+```bash
     # first update local master
     $ git checkout master
     $ git pull --rebase
@@ -60,8 +62,9 @@
     $ git checkout feat-myfeature
     $ git rebase master
     $ git push master
-
+```
 ## Some helpful tips
+```bash
     # to see info about the remote and which branches you're tracking
     $ git remote show origin
       * remote origin
@@ -87,7 +90,7 @@
     $ git push origin :<branchName>
 
     # and yes the ':' is a rather obtuse syntax for deleting a branch!
-
+```
 # Tutorials
 1. [Git Magic](http://www-cs-students.stanford.edu/~blynn/gitmagic/)
 2. [Pro Git](http://git-scm.com/book)
