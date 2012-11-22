@@ -26,3 +26,12 @@ The folder has the following structure:
           * **...**
      * **questions.json** : JSON object containing a list of all questions for those slides
      * *no js files allowed (they will be discarded).*
+
+Data Structure & Storage
+------------------------
+
+Slides are uploaded as above. (As an archive if upload of directory is not possible.)
+the questions.json file is parsed and integrated in a collection, the rest of the uploaded data remains as is, in the folder.
+
+The remaining data will be stored in a multiples collections (MangoDB). See chart below:
+![Data Structure](http://atelier.inf.usi.ch/~dafflonj/asq/ASQ_DB_model.png)
