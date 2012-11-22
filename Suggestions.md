@@ -42,5 +42,5 @@ The remaining data will be stored in a multiples collections (MangoDB). See char
 
 Slides are uploaded the same as above except for the questions.json file which is not parsed into a collection but left as is and loaded into memory if the slides are needed.
 
-This case only uses two collections: the users and the slides.
+This case only uses two collections, the users and the slides:  
 ![Data Structure 2](http://atelier.inf.usi.ch/~dafflonj/asq/ASQ_DB_model_2.png)
