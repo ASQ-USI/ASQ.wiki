@@ -16,8 +16,8 @@ URL Structure
 Presentation Upload Structure
 -----------------------------
 
-Upload a single folder whose name will be used as the presentation title. (Can be changed later on.)
-The folder has the following structure.
+Upload a single folder whose name will be used as the presentation title. (Can be changed later on.)  
+The folder has the following structure:
  * **Folder (Presentation title)**
      * **index.html** Only contains the div="impress" part of the impress presentation not a full html page. Eventually could be changed to index.ejs or impress.ejs.
      * **style.css** (style used for your impress presentation)
