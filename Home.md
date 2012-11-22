@@ -3,7 +3,8 @@ Welcome to the ASQ wiki!
 
 Mettings
 --------
-* [First Meeting](https://github.com/jacquesd/ASQ/wiki/1st-meeting)
+1. [First Meeting](https://github.com/jacquesd/ASQ/wiki/1st-meeting)
+2. [Second Meeting](https://github.com/jacquesd/ASQ/wiki/2nd-meeting)
 
 
 Not much so far, feel free to add pages and please link them below.
