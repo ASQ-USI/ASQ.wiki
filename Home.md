@@ -5,6 +5,7 @@ Mettings
 --------
 1. [First Meeting](https://github.com/jacquesd/ASQ/wiki/1st-meeting)
 2. [Second Meeting](https://github.com/jacquesd/ASQ/wiki/2nd-meeting)
+     * [Second Meeting: Tasks](https://github.com/jacquesd/ASQ/wiki/2nd-meeting:-tasks)
 
 
 Not much so far, feel free to add pages and please link them below.
