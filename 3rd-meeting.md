@@ -13,11 +13,12 @@
 ## Max
 3. Have the presentation ready
 
-
-git remote update
-git branch -a
-git fetch origin <remote name>:<local name>
-git branch --set-upstream <local name> origin/<remote name>
+```bash
+$ git remote update
+$ git branch -a
+$ git fetch origin <remote name>:<local name>
+$ git branch --set-upstream <local name> origin/<remote name>
+```
 
 1. What is your project about?
 2. How you set up git, organise your work (jacques is doing this, marg is that, max i)
