@@ -14,7 +14,7 @@ Mettings
 Not much so far, feel free to add pages and please link them below.
 
 ***
-* [Archtecture](https://github.com/jacquesd/ASQ/wiki/Architecture)
+* [Architecture](https://github.com/jacquesd/ASQ/wiki/Architecture)
 * [Roadmap](https://github.com/jacquesd/ASQ/wiki/Roadmap)
 * [TODO](https://github.com/jacquesd/ASQ/wiki/TODO)
 * [Suggestions] (https://github.com/jacquesd/ASQ/wiki/Suggestions)
