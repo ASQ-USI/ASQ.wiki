@@ -10,9 +10,17 @@
 1. Questions Editor
 2. Questions Presentation (Out of limits stuff)
 3. More stats 
-4. See previous slides 
-5. server side edit of slides 
+4. server side edit of slides
+5. Upload of zip-archives
+ 
 
 ## Version 0.3 
+1. Questions popping up during slideshow
+2. Answers are collected and stored in DB
+3. Server side edit of slides  
+4. Images of imagefolder are displayed / images can be uploaded
+
 
 ## Version 1.0
+1. Bug fixing
+2. Sample Presentation for show off
