@@ -23,6 +23,10 @@ In the following sections we present the architecture of the basic entities of A
 * *links* : `[String]` : Links to be included with the slideshow in the head part of the page.  
 (For css and such.)
 <h3 id="Question">Question</h3>
+* *questionText* : `String` Text of the question
+* *questionType* : `String` Used to categorize the question by its type
+* *afterslide* : `String` Indicates after which slides the question comes
+* *answeroptions* : `[ObjectId]` References to the possible answer options provided with the question.  
 <h3 id="Session">Session</h3>
 * *presenter* : `ObjectId` Reference to the user in control of the session.
 * *slides* : `ObjectId` Reference to the slides used in the session.
