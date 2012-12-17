@@ -10,9 +10,6 @@ Mettings
 4. [Fourth Meeting](https://github.com/jacquesd/ASQ/wiki/4th-meeting)
 5. [Fifth Meeting](https://github.com/jacquesd/ASQ/wiki/5th-meeting)
 
-
-Not much so far, feel free to add pages and please link them below.
-
 ***
 * [Architecture](https://github.com/jacquesd/ASQ/wiki/Architecture)
 * [Roadmap](https://github.com/jacquesd/ASQ/wiki/Roadmap)
