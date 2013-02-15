@@ -59,8 +59,7 @@
     $ git pull --rebase
 
     # ... then rebase your branch on top of master
-    $ git checkout feat-myfeature
-    $ git rebase master
+    $ git rebase feat-myfeature
     $ git push master
 ```
 ## Some helpful tips
