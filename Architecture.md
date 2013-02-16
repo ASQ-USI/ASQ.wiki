@@ -22,6 +22,7 @@ In the following sections we present the architecture of the basic entities of A
 * *questions* : `[ObjectId]` References to the questions related to the slideshow.
 * *links* : `[String]` : Links to be included with the slideshow in the head part of the page.  
 (For css and such.)
+* *path* : `[Virtual:String]` : Local path to the slideshow folder on the server, to be used internally only.
 <h3 id="Question">Question</h3>
 * *questionText* : `String` Text of the question
 * *questionType* : `String` Used to categorize the question by its type
@@ -41,7 +42,7 @@ In the following sections we present the architecture of the basic entities of A
 (Ansers are stored in a different db.)
 * *showingQuestion* : `Boolean` Indicates the state of a question popup.
 * *showingAnswer* : `Boolean` Indicates the state of a answer popup.
-* *nextQuestion* : `Boolean (Virtual)` Indicates if there is a question after the current slide.
+* *question* : `Method with callback` Callback return err and question. If there no error, err is null. If there is no question, question is null.
 * *path* : `String` (Virtual) Returns the path to the folder containing the slides.
 <h3 id="Stats">Stats</h3>
 
