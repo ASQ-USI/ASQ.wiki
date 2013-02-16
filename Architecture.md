@@ -63,14 +63,16 @@ If a answer can be displayed, a `answer` event is transmitted to all namespaces.
 * `submit` Emitted by followers (in the `folo` namespace) when a follower submits his answer to a question.
 
 ### Routes
-* `/live/:user` : `Verb: GET` Follow a live presentation from user *:user*.
-* `/admin` : `Verb: GET` Control your live presentation.
-* `/upload` : `Verb: POST` Upload a presentation archive. (The archive must be located at `req.files.upload`)
-* `/start/:id` : Initialize a new session with the slides matching id, providing the authentificated use matches the owner of the slides.
+* `/live/:user/` : `Verb: GET` Follow a live presentation from user *:user*.
+* `/admin/` : `Verb: GET` Control your live presentation.
+* `/user/:user/upload/` : `Verb: POST` Upload a presentation archive. (The archive must be located at `req.files.upload`)
+* `/start/:id/` : Initialize a new session with the slides matching id, providing the authenticated use matches the owner of the slides.
 
 > Use absolute path to serve files from the public folder.
 > For example to serve the file style.css in the css folder in public,  
 > the path should be `/css/style.css` and not `css/style.css`.
+
+> All paths should end up with a trailing `/`.
 
 #### Reserved internal routes
 The following routes are reserved and used for the websocket traffic.
