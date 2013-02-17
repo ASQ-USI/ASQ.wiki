@@ -49,18 +49,26 @@ In the following sections we present the architecture of the basic entities of A
 ## Implementation Details
 ### WebSockets
 Websockets connect immediately once the page is loaded. Admin sockets should be authenticated.
+Unless specified otherwise, events are only transmitted to sockets within the same session (in all namespaces).
+> Events transmitted to and from the server via websockets should have the following structure: `asq:<event name>` where `<event name>` is meaningful and unique name to describe the event.
+
+> Local events should have start with the `local` prefix. See below.
+
 #### Events
-* `viewer` : Emitted by a viewer when he first joins the `folo` namespace.
-* `admin` : Emitted by an admin when he first joins the `ctrl` namespace.
-* `impress:start`  : Emitted by an admin when he hides the welcome popup and starts the presentation. Sent to all namespaces.
-* `goto` : Emitted by an admin when he moves to a slide. Re-transmitted to all namespaces.  
+* `asq:viewer` : Emitted by a viewer when he first joins the `folo` namespace.
+* `asq:viewers-update` : Emitted to the `ctrl` namespace to notify of a change in the `folo` namespace. 
+* `asq:admin` : Emitted by an admin when he first joins the `ctrl` namespace.
+* `asq:start`  : Emitted when the presentation starts. Sent to all namespaces. Also sent to new sockets which connects after the presentation has started.
+* `asq:goto` : Emitted by an admin when he moves to a slide. Re-transmitted to all namespaces.  
 If there is a question, a `question` event is transmitted instead.
-* `question` : Emitted from the `ctrl` namespace when a question needs to be displayed.
-* `show:answer` Emitted to `ctrl` namespace when then answer needs to be displayed.  
-If a answer can be displayed, a `answer` event is transmitted to all namespaces.
-* `answer` Emitted from `ctrl` to all namespaces. Indicates a popup answer must be displayed.
-* `hide` Emitted from `ctrl` to all namespaces. Indicates a popup answer must be hidden.
-* `submit` Emitted by followers (in the `folo` namespace) when a follower submits his answer to a question.
+* `asq:goto-force` : Similar to `asq:goto` but forces to move to a slide. (Obsolete)
+* `asq:question` : Emitted from the `ctrl` namespace when a question needs to be displayed.
+* `asq:answer` : Emitted from `ctrl` to all namespaces. Indicates a popup answer must be displayed.
+* `asq:hide-answer` : Emitted from `ctrl` to all namespaces. Indicates a popup answer must be hidden.
+* `asq:submit` : Emitted by followers (in the `folo` namespace) when a follower submits his answer to a question.
+* `asq:resubmit` : Similar to submit but called instead of submit every time after submit has been emitted initially.
+> This is also a form of client-side filtering which should not be present and needs to be changed.
+* `asq:show-stats`
 
 ### Routes
 * `/live/:user/` : `Verb: GET` Follow a live presentation from user *:user*.
