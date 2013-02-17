@@ -54,7 +54,7 @@ Unless specified otherwise, events are only transmitted to sockets within the sa
 
 > Local events should start with the `local` prefix. See below.
 
-#### Events
+#### WebSockets Events
 * `asq:viewer` : Emitted by a viewer when he first joins the `folo` namespace.
 * `asq:viewers-update` : Emitted to the `ctrl` namespace to notify of a change in the `folo` namespace. 
 * `asq:admin` : Emitted by an admin when he first joins the `ctrl` namespace.
@@ -69,6 +69,11 @@ If there is a question, a `question` event is transmitted instead.
 * `asq:resubmit` : Similar to submit but called instead of submit every time after submit has been emitted initially.
 > This is also a form of client-side filtering which should not be present and needs to be changed.
 * `asq:show-stats`
+
+### Client-Side events
+Client side events are event triggered locally on the client (mostly to cinteract with the web-socket) and are not sent to the server.
+* `local:submit` : Triggered from a viewer, when he wants to submit an answer for the first time.
+* `local:resubmit` : Triggered from a viewer when he wants to change (resubmit) his answer for a different one. (This should be changed to a single submit event and the server should find out if it is a resubmit or not.)
 
 ### Routes
 * `/live/:user/` : `Verb: GET` Follow a live presentation from user *:user*.
