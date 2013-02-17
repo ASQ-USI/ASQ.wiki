@@ -22,7 +22,7 @@ In the following sections we present the architecture of the basic entities of A
 * *questions* : `[ObjectId]` References to the questions related to the slideshow.
 * *links* : `[String]` : Links to be included with the slideshow in the head part of the page.  
 (For css and such.)
-* *path* : `[Virtual:String]` : Local path to the slideshow folder on the server, to be used internally only.
+* *path* : `(Virtual) String` : Local path to the slideshow folder on the server, to be used internally only.
 <h3 id="Question">Question</h3>
 * *questionText* : `String` Text of the question
 * *questionType* : `String` Used to categorize the question by its type
@@ -52,7 +52,7 @@ Websockets connect immediately once the page is loaded. Admin sockets should be 
 Unless specified otherwise, events are only transmitted to sockets within the same session (in all namespaces).
 > Events transmitted to and from the server via websockets should have the following structure: `asq:<event name>` where `<event name>` is meaningful and unique name to describe the event.
 
-> Local events should have start with the `local` prefix. See below.
+> Local events should start with the `local` prefix. See below.
 
 #### Events
 * `asq:viewer` : Emitted by a viewer when he first joins the `folo` namespace.
