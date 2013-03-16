@@ -16,3 +16,4 @@ Mettings
 * [TODO](https://github.com/jacquesd/ASQ/wiki/TODO)
 * [Suggestions] (https://github.com/jacquesd/ASQ/wiki/Suggestions)
 * [Git Stuff] (https://github.com/jacquesd/ASQ/wiki/Git-stuff)
+* [Presentation Upload and Structure](https://github.com/jacquesd/ASQ/wiki/Presentation-Upload-and-Structure)
