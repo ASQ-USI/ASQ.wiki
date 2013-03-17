@@ -6,12 +6,24 @@ Add suggestions for the project below (do not change suggestions from others.)
 URL Structure
 -------------
 
+### v0.1
+
 * **/** : Login / Sign Up screen for presenters.
 * **/:user** : Profile page
 * **/:user/admin** : Display and control slides when it is broadcast.
 * **/:user/stats** : Display stats about slides currently broadcast. Nb of viewers, audience participation, ...
 * **/:user/live** : Display and follow the slides, answer questions as they come.
 * **/:user/edit/:presentation** : Questions editor for the slides. (Optional)
+
+### v0.2 (Work in Progress)
+
+* **/** : Login / Sign Up screen for presenters.
+* **/{username}** : Profile page
+* **/{username}/admin** : Display and control slides when it is broadcast.
+* **/{username}/stats** : Display stats about slides currently broadcast. Nb of viewers, audience participation, ...
+* **/{username}/live** : Display and follow the slides, answer questions as they come.
+* **/{username}/edit?slideshow={slideshowID}** : Questions editor for the slides. (Optional)
+
 
 Presentation Upload Structure
 -----------------------------
