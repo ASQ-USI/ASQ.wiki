@@ -18,3 +18,4 @@ Mettings
 * [Git Stuff] (https://github.com/ASQ-USI/ASQ/wiki/Git-stuff)
 * [Presentation Upload and Structure](https://github.com/ASQ-USI/ASQ/wiki/Presentation-Upload-and-Structure)
 * [Routes](https://github.com/ASQ-USI/ASQ/wiki/Routes)
+* [Sockets](https://github.com/ASQ-USI/ASQ/wiki/Sockets)
