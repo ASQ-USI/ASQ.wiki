@@ -42,6 +42,10 @@ POST /sign_in/
 #### Sign out user 
 ````
 POST /sign_out/
+
+#### Upload a presentation
+````
+GET /:user/upload/
 ````
 
 #### List user account settings
@@ -93,10 +97,19 @@ GET /:user/presentations/:presentationid
 ````
 ###### Parameters
 <dl>
-<dt>slide_id</dt>
+  <dt>role</dt>
+  <dd>
+    <code>viewer</code>,<code>presenter</code>,<code>assistant</code>,
+    default: the role of the the user. 
+  </dd>
+  <dt>view</dt>
+  <dd><code>presentation</code>,<code>ctrl</code>,
+    default: <code>presentation</code>.</dd>
+  <dt>slide_id</dt>
   <dd>
 The string id of the slide as specified inside the html of the presentation.</dd>
 </dl>
+
 
 #### Create new presentation (upload a file) 
 ````
