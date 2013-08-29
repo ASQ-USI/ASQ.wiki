@@ -26,37 +26,37 @@ GET /:user
 
 ####  Create new user 
 ````
-GET /register/
+GET /register
 ````
 
 #### Sign in page 
 ````
-GET /sign_in/
+GET /sign_in
 ````
 
 #### Authenticate user 
 ````
-POST /sign_in/
+POST /sign_in
 ````
 
 #### Sign out user 
 ````
-POST /sign_out/
+POST /sign_out
 ````
 
 #### Upload a presentation
 ````
-GET /:user/upload/
+GET /:user/upload
 ````
 
 #### List user account settings
 ````
-GET /:user/settings/
+GET /:user/settings
 ````
 
 #### Update user account settings
 ````
-PUT /:user/settings/
+PUT /:user/settings
 ````
 
 #### Check if the supplied parameters exist
@@ -137,7 +137,7 @@ GET /:user/presentations/:presentationid/edit
 
 #### list all questions of the user
 ````
-GET /:user/questions/
+GET /:user/questions
 ````
 ###### Parameters
 <dl>
