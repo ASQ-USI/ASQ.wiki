@@ -42,6 +42,7 @@ POST /sign_in/
 #### Sign out user 
 ````
 POST /sign_out/
+````
 
 #### Upload a presentation
 ````
