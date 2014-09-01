@@ -187,15 +187,12 @@ GET /:user/questions/:questionid/edit
 
 #### Initialize a new session for a specific presentation 
 ````
-POST /:user/presentations/:presentationid
+POST /:user/presentations/:presentationid/live
 ````
-###### Parameters
-<dl>
-<dt>start</dt>
-  <dd>
-Starts a new presentation. Empty value</dd>
-<strong>Note:</strong> If <code>start</code> is not specified a request that contains valid presentation fields may alter the presentation,
-</dl>
+#### Stop the live session of a specific presentation 
+````
+DELETE /:user/presentations/:presentationid/live
+````
 
 #### List live presenations for :user
 Useful as a permalink and also in case we have
