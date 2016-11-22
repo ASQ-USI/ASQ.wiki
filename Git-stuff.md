@@ -36,7 +36,7 @@
 ```bash
     # first update local master
     $ git checkout master
-    $ git pull --rebase
+    $ git pull
 
     # create a branch for the feature you want to work on
     $ git checkout -b feat-myfeature
@@ -50,13 +50,13 @@
     $ git commit -m "Meaningful commit message"
 
     #pull updates from remote and the push your work to remote
-    $ git pull --rebase
+    $ git pull
     $ git push
 
     # When it's time to merge to the master you do the following steps:
     # First pull the latest changes to your local master branch...
     $ git checkout master
-    $ git pull --rebase
+    $ git pull
 
     # ... then rebase your branch on top of master
     $ git rebase feat-myfeature
