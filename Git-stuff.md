@@ -18,7 +18,7 @@
     # I can now pull or push, without having to specify the current branch
     # as an argument; I just mess around with the checked-out branch:
     $ git push
-    $ git pull --rebase
+    $ git pull
 ```
 ## When I want to work on sb else's branch:
 ```bash
@@ -30,7 +30,7 @@
     # having to pass it as an argument
     $ git checkout not_mine
     $ git push
-    $ git pull --rebase
+    $ git pull
 ```
 ## Typical workflow
 ```bash
