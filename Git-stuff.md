@@ -51,6 +51,7 @@
 
     # At this point it may be a good idea to open a pull request so
     # that you can get feedback on your work.
+    # You can do this from the github website.
 
     #pull updates from remote and the push your work to remote
     $ git pull
