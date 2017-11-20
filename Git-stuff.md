@@ -20,7 +20,7 @@
     $ git push
     $ git pull
 ```
-## When I want to work on sb else's branch:
+## When I want to work on somebody else's branch:
 ```bash
     # fetch 'not_mine' from 'origin' and let git know I want a new branch
     # called 'not_mine' to track 'origin/not_mine'
