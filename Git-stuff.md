@@ -1,4 +1,4 @@
-#Short guide
+# Short guide
 ## When I want to create a new branch:
 ```bash
     #create a new branch named "mine" from the current branch
