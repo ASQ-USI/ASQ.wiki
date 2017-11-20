@@ -49,6 +49,9 @@
     #commit
     $ git commit -m "Meaningful commit message"
 
+    # At this point it may be a good idea to open a pull request so
+    # that you can get feedback on your work.
+
     #pull updates from remote and the push your work to remote
     $ git pull
     $ git push
@@ -58,7 +61,11 @@
     $ git checkout master
     $ git pull
 
-    # ... then rebase your branch on top of master
+    # ... then merge your branch on top of master
+    $ git merge feat-myfeature
+    $ git push master
+
+    # OR rebase your branch on top of master
     $ git rebase feat-myfeature
     $ git push master
 ```
